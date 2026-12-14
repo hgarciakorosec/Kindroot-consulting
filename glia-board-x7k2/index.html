@@ -216,7 +216,7 @@ section{scroll-margin-top:46px}
 <section class="scr d hero" id="top"><div class="in">
 <p class="ey rv">Proposal for board approval</p>
 <h1 class="h rv">Glia<br><span class="gt">Technologies, Inc.</span></h1>
-<p class="sub rv">We recommend replacing Cisco UCCX Contact Center and Interface.AI with Glia. About $37K more in Year 1, about $320K saved over five years.</p>
+<p class="sub rv">We recommend replacing Cisco UCCX Contact Center and Interface.AI with Glia. Cost-neutral in Year 1, about $415K saved over five years.</p>
 <p class="fine rv">Board of Directors · December 16, 2026 · Highlighted items are placeholders to complete before distribution</p>
 </div></section>
 
@@ -347,8 +347,8 @@ section{scroll-margin-top:46px}
 
 <section class="scr l" id="numbers"><div class="in">
 <p class="ey rv">The numbers</p>
-<h2 class="h2 rv">About $37K more in Year 1.</h2>
-<p class="mega gt zm" style="margin-top:20px">$320K</p>
+<h2 class="h2 rv">Cost-neutral in Year 1.</h2>
+<p class="mega gt zm" style="margin-top:20px">$415K</p>
 <p class="sub rv" style="margin-top:12px">Projected five-year savings versus staying where we are.</p>
 <div class="chart" id="chart"></div>
 <div class="key"><span><i style="background:#D9D9DE"></i>Status quo</span><span><i style="background:#7E4480"></i>With Glia</span><span style="color:#00897B;font-weight:600">Net savings above each year</span></div>
@@ -368,8 +368,8 @@ section{scroll-margin-top:46px}
 <h2 class="h2 rv">The terms.</h2>
 <div class="bento">
 <div class="tile w2 rv"><span class="lb">Term</span><span class="v">March 1, 2027 to June 30, 2032</span><p>Five contract years. Year 1 runs through June 30, 2028.</p></div>
-<div class="tile w2 rv"><span class="lb">Subscription pricing</span><dl class="prices"><dt>Year 1</dt><dd>$160,000</dd><dt>Year 2</dt><dd>$530,500</dd><dt>Years 3–5</dt><dd>$589,444 a year</dd></dl><p>Years 3–5 include $176,833 for four additional months of service, spread at about $59K a year.</p></div>
-<div class="tile w2 rv"><span class="lb">Implementation</span><span class="v">$125,000</span><p>One-time, in Year 1: Glia Digital $55,000 and Glia Voice $70,000.</p></div>
+<div class="tile w2 rv"><span class="lb">Subscription pricing</span><dl class="prices"><dt>Year 1</dt><dd>$120,000</dd><dt>Year 2</dt><dd>$530,500</dd><dt>Years 3–5</dt><dd>$589,444 a year</dd></dl><p>Years 3–5 include $176,833 for four additional months of service, spread at about $59K a year.</p></div>
+<div class="tile w2 rv"><span class="lb">Implementation</span><span class="v">$70,000</span><p>One-time, in Year 1.</p></div>
 <div class="tile w4 rv"><span class="lb">Glia Voice: a complete voice call center</span><ul class="chk"><li>IVR, inbound calls, 1:1 outbound calling and 1:1 SMS</li><li>Routing and queuing, recording, monitoring and reporting</li><li>AI Virtual Assistant for phone, for authenticated and non-authenticated banking journeys</li><li>Real-time speech-to-text transcription</li><li>AI automation tools for agents</li><li>AI Insights for managers and executives</li></ul><p>All handled within the unified workzone of the Glia Interaction Platform.</p></div>
 <div class="tile w2 rv"><span class="lb">Glia Screen Recording</span><span class="v" style="font-size:clamp(22px,2.2vw,28px)">A visual record of every call</span><p>Secure, cloud-native capture of a teammate’s desktop during voice interactions, with multi-screen capture and cloud storage.</p></div>
 <div class="tile w6 rv"><span class="lb">Unlimited, at no added cost</span><ul><li>Seat licenses</li><li>Telephony minutes</li><li>API calls</li><li>Data storage</li></ul></div>
@@ -403,8 +403,8 @@ section{scroll-margin-top:46px}
 <p class="m">We ask the Board to approve a five-year agreement with Glia Technologies, Inc. to replace Cisco UCCX Contact Center and our Interface.AI phone AI with one platform, with implementation beginning in March 2027. Subject to satisfactory legal review and successful negotiation of mutually acceptable contract terms, </p>
 </div>
 <div class="why3">
-<div class="rv"><b class="gt">$37K</b><span>Added cost in Year 1 versus staying where we are</span></div>
-<div class="rv"><b class="gt">$320K</b><span>Projected savings over five years at a fixed price</span></div>
+<div class="rv"><b class="gt">$0</b><span>Added cost in Year 1, within the budget already set to replace Cisco UCCX Contact Center</span></div>
+<div class="rv"><b class="gt">$415K</b><span>Projected savings over five years at a fixed price</span></div>
 <div class="rv"><b class="gt">1</b><span>Platform for every member conversation, as we grow to $2B in assets by 2030</span></div>
 </div>
 </div></section>
@@ -439,15 +439,15 @@ section{scroll-margin-top:46px}
 const years=['Y1','Y2','Y3','Y4','Y5'];
 const span=['2027–28','2028–29','2029–30','2030–31','2031–32'];
 const sq=[699552,699552,699552,699552,699552];
-const pr=[736338,672847,589444,589444,589444];
-const net=[-36786,26705,110108,110108,110108];
+const pr=[641338,672847,589444,589444,589444];
+const net=[58214,26705,110108,110108,110108];
 const k=v=>'$'+Math.round(v/1000)+'K';
-const max=760000;
-document.getElementById('chart').innerHTML=years.map((y,i)=>`<div class="yr"><span class="sv">${net[i]<0?'−':'+'}${k(Math.abs(net[i]))}</span><div class="pair"><div class="bar q" style="height:${sq[i]/max*100}%" title="Status quo ${k(sq[i])}"></div><div class="bar p" style="height:${pr[i]/max*100}%" title="With Glia ${k(pr[i])}"></div></div><span class="yl"><b>${y}</b><span>${span[i]}</span></span></div>`).join('');
-const rows=[['g','Status quo'],['','Glia (current digital seats, CV, AI mgmt)',98844,98844,98844,98844,98844],['','Interface usage',205308,205308,205308,205308,205308],['','Interface license',365400,365400,365400,365400,365400],['','Cisco UCCX Contact Center',30000,30000,30000,30000,30000],['t','Status quo spend',...sq],['g','Proposed'],['','Glia (voice, digital, AI, GRM, unlimited usage and seats)',160000,530500,589444,589444,589444],['','Glia implementation (one-time)',125000,null,null,null,null],['','Cisco UCCX Contact Center (7 months)',17500,0,0,0,0],['','Interface usage (4 months)',68438,0,0,0,0],['','Interface licenses (ending 1/2029)',365400,142347,0,0,0],['t','Proposed spend',...pr],['n','Net savings',...net]];
-const $=v=>v==null?'—':(v<0?'−$':'$')+Math.abs(v).toLocaleString('en-US');
+const max=720000;
+document.getElementById('chart').innerHTML=years.map((y,i)=>`<div class="yr"><span class="sv">+${k(net[i])}</span><div class="pair"><div class="bar q" style="height:${sq[i]/max*100}%" title="Status quo ${k(sq[i])}"></div><div class="bar p" style="height:${pr[i]/max*100}%" title="With Glia ${k(pr[i])}"></div></div><span class="yl"><b>${y}</b><span>${span[i]}</span></span></div>`).join('');
+const rows=[['g','Status quo'],['','Glia (current digital seats, CV, AI mgmt)',98844,98844,98844,98844,98844],['','Interface usage',205308,205308,205308,205308,205308],['','Interface license',365400,365400,365400,365400,365400],['','Cisco UCCX Contact Center',30000,30000,30000,30000,30000],['t','Status quo spend',...sq],['g','Proposed'],['','Glia (voice, digital, AI, GRM, unlimited usage and seats)',120000,530500,589444,589444,589444],['','Glia implementation (one-time)',70000,null,null,null,null],['','Cisco UCCX Contact Center (7 months)',17500,0,0,0,0],['','Interface usage (4 months)',68438,0,0,0,0],['','Interface licenses (ending 1/2029)',365400,142347,0,0,0],['t','Proposed spend',...pr],['n','Net savings',...net]];
+const $=v=>v==null?'—':'$'+v.toLocaleString('en-US');
 const cls={t:'tot',n:'net'};
-const secs=[['top','Introduction',''],['contents','Contents',''],['why','Where we started','Why Interface.AI was right in 2022'],['growth','Then we grew','Calls up 33% since the merger'],['compare','Interface.AI vs. Glia','Every pain point, answered'],['glia','A partner since 2021','Five years with Glia on chat'],['diligence','How we evaluated','Five platforms compared'],['references','Reference calls','Two credit unions on Glia'],['economics','Economics','Why a flat price wins'],['numbers','The numbers','$320K over five years'],['detail','Five-year detail','Optional: every line item'],['contract','Contract terms','Term, price and unlimited clauses'],['timeline','Timeline','From kickoff to go-live'],['approval','Our request','What we’re asking for'],['demos','Appendix: Demos','Optional: key features on video'],['peers','Appendix: Peer results','What similar credit unions got']];
+const secs=[['top','Introduction',''],['contents','Contents',''],['why','Where we started','Why Interface.AI was right in 2022'],['growth','Then we grew','Calls up 33% since the merger'],['compare','Interface.AI vs. Glia','Every pain point, answered'],['glia','A partner since 2021','Five years with Glia on chat'],['diligence','How we evaluated','Five platforms compared'],['references','Reference calls','Two credit unions on Glia'],['economics','Economics','Why a flat price wins'],['numbers','The numbers','$415K over five years'],['detail','Five-year detail','Optional: every line item'],['contract','Contract terms','Term, price and unlimited clauses'],['timeline','Timeline','From kickoff to go-live'],['approval','Our request','What we’re asking for'],['demos','Appendix: Demos','Optional: key features on video'],['peers','Appendix: Peer results','What similar credit unions got']];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('toc').innerHTML=secs.filter(s=>s[2]).map(s=>`<a href="#${s[0]}" data-go="${s[0]}"><b>${s[1]}</b><span>${s[2]}</span></a>`).join('');
 /* Add each YouTube link to url when ready, e.g. 'https://www.youtube.com/watch?v=...' */
